@@ -1,0 +1,5 @@
+Noto Sans KR (NotoSansKR-VF.woff2)
+- 원본: Noto Sans KR, Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+- 라이선스: SIL Open Font License 1.1 (https://scripts.sil.org/OFL)
+- 이 사이트는 가변 폰트 원본을 사이트에 쓰인 문자만 남기도록 서브셋한 파일을 사용합니다.
+  서브셋에는 일부 기호/이모지가 없어 운영체제 기본 폰트로 대체됩니다.
